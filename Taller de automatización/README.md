@@ -1,3 +1,8 @@
+# Estudiantes
+
+Nicolas Daniel Bayona Ortiz.
+Juan Antonio Bonett Sanchez.
+
 # Taller de Funciones
 
 Implementación en C++ de funciones matemáticas (seno, coseno, raíz, etc.) sin usar librerías prefabricadas.
